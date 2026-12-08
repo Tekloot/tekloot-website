@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEMPLATE ONLY. Replace every https://YOUR-DOMAIN.example URL with the verified canonical HTTPS URL before saving as sitemap.xml and submitting to Search Console. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/guides.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/top-picks.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/products.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/about.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/contact.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/disclosure.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/privacy.html</loc></url>
+</urlset>
