@@ -1,0 +1,10 @@
+TEKLOOT BRAND ALIGNMENT
+
+The TekLoot logo is the source of truth for the website's visual identity.
+- Main surfaces: near-black / deep violet.
+- Accent: the logo's violet with a magenta-to-purple gradient.
+- Header/footer use the complete supplied logo lockup; do not add a second text wordmark beside it.
+- tekloot-logo.png is the original white-on-transparent lockup for dark surfaces.
+- tekloot-logo-light.png is a contrast-adjusted lockup for light surfaces.
+- Buttons, links, focus states and active navigation should use the brand gradient or violet family.
+- Do not introduce coral, orange or unrelated accent colours.

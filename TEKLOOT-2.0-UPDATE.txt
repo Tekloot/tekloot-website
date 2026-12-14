@@ -1,0 +1,26 @@
+TEKLOOT 2.0 — VISUAL AND MOBILE UPDATE
+
+What changed
+- Introduced a lighter editorial technology visual direction with warm off-white backgrounds, charcoal typography and restrained burnt-orange accents.
+- Reduced glow effects, gradient-heavy panels, excessive rounded cards and hover effects.
+- Kept the existing TekLoot logo, pages, guide content, product data, analytics files and affiliate functionality.
+- Added a dedicated styles-v2.css override so the previous stylesheet remains available as a fallback/reference.
+- Fixed the mobile navigation class mismatch: the JavaScript now toggles .is-open, matching the responsive CSS.
+- Improved mobile guide readability, component stacking, specification tables, image sizing, spacing and touch navigation.
+- Added Escape-key and outside-click handling for the mobile menu.
+
+Deploy this update
+1. Extract this ZIP.
+2. Open the tekloot_site folder in VS Code.
+3. Copy/replace the contents of that folder into your existing local TekLoot repository.
+4. In the VS Code terminal run:
+   git status
+   git add .
+   git commit -m "Refresh TekLoot visual design and mobile layout"
+   git push
+5. Cloudflare should automatically deploy the new commit from the main branch.
+
+Important
+- This ZIP does not change the live website by itself. The live site changes only after you push the updated files to GitHub and Cloudflare completes its deployment.
+- Keep your existing analytics-config.js measurement settings and any later edits you have made locally. This package is based on the restored original design archive from 8 December 2026. If you have made newer edits since then, compare/merge them before replacing files.
+- Test the site on a real phone after deployment, especially Guides, Products, Top Picks and the mobile navigation.
