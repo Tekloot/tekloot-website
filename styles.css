@@ -197,3 +197,42 @@ body:has(.home-main){background:radial-gradient(ellipse at 50% 0%,rgba(113,48,18
  .site-footer .brand{width:132px}.site-footer .brand img{width:132px;height:78px}
 }
 @media(prefers-reduced-motion:reduce){.nav-links a,.button,.side-link{transition:none!important}}
+
+
+/* TekLoot motion system — restrained, fast and touch-friendly. */
+:root{--motion-ease:cubic-bezier(.2,.7,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .button,.icon-btn,.menu-btn,.nav-links a,.feature-card,.product,.build-card,.review-card,.side-link,.showcase-image img{transition:transform .28s var(--motion-ease),box-shadow .28s var(--motion-ease),border-color .28s ease,background-color .28s ease,color .2s ease,filter .28s ease}
+ .motion-ready .motion-reveal{opacity:0;transform:translate3d(0,22px,0);transition:opacity .68s var(--motion-ease),transform .68s var(--motion-ease);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
+ .motion-ready .motion-reveal.is-visible{opacity:1;transform:translate3d(0,0,0);will-change:auto}
+ .motion-ready .home-intro h1,.motion-ready .hero-copy h1{animation:tekloot-heading-in .8s var(--motion-ease) both}
+ .motion-ready .home-intro p,.motion-ready .hero-intro{animation:tekloot-copy-in .75s .12s var(--motion-ease) both}
+ .motion-ready .hero-actions{animation:tekloot-copy-in .75s .2s var(--motion-ease) both}
+ .button.gradient-button:hover,.button:hover{transform:translateY(-2px)}
+ .feature-card:hover,.product:hover,.review-card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(110,55,180,.12);border-color:rgba(166,90,243,.42)}
+ .build-card:hover{border-color:rgba(166,90,243,.4)}
+ .nav-links a{position:relative}
+ .nav-links a:after{transition:width .25s var(--motion-ease),opacity .25s ease}
+ .showcase-image img,.hero-art img{transition:transform .3s ease-out}
+ .price-total.value-updated{animation:tekloot-price-pulse .42s ease}
+}
+@keyframes tekloot-heading-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes tekloot-copy-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes tekloot-price-pulse{0%{filter:brightness(1)}45%{filter:brightness(1.55);text-shadow:0 0 18px rgba(166,90,243,.4)}100%{filter:brightness(1);text-shadow:none}}
+/* Touch devices: never leave hover-only visual states stuck after a tap. */
+@media (hover: none), (pointer: coarse){
+ .feature-card:hover .feature-image img{transform:none}
+ .feature-card:hover,.product:hover,.review-card:hover,.button:hover{transform:none;box-shadow:none}
+ .showcase-image img,.hero-art img{transform:none!important}
+}
+@media(max-width:700px){
+ .motion-ready .motion-reveal{transform:translate3d(0,14px,0);transition-duration:.48s;transition-delay:0ms}
+ .motion-ready .motion-reveal.is-visible{transform:none}
+ .feature-card:hover,.product:hover,.review-card:hover,.button:hover{transform:none;box-shadow:none}
+ .showcase-image img,.hero-art img{transition:none}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}
+ .motion-reveal{opacity:1!important;transform:none!important}
+}
